@@ -20,10 +20,8 @@
 I am a **B.Tech ECE undergraduate (Class of 2028)** at the **National Institute of Technology Karnataka (NITK) Surathkal**. 
 My passion lies in building highly optimized digital systems, exploring computer architecture, and diving deep into ASIC and FPGA workflows.
 
-- 🌱 **Currently learning:** Advanced Computer Architecture, physical design intricacies, and system-level hardware verification.
 - 👯 **Community & Leadership:** Sub SIG Head & SMP Mentor at **ACM NITK Vidyut Club**, where I organize technical workshops and managed *Innovision* (flagship event).
 - 💬 **Ask me about:** Verilog, RTL design, static timing analysis, and FPGA prototyping.
-- ⚡ **Fun fact:** I love optimizing hardware architectures to extract maximum performance!
 
 ---
 
