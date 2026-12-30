@@ -1,110 +1,31 @@
-<h1 align="center">Hi there, I'm Rahul Prashanth 👋</h1>
-<h3 align="center">Electronics & Communication Engineering | RTL Design | ASIC & FPGA Development</h3>
+# Rahul Prashanth
 
-<p align="center">
-  <a href="mailto:rahulprashanth.241ec144@nitk.edu.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/rahul-prashanth-956229313">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/rahulprashanth01">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+ECE undergraduate at NITK Surathkal (Class of 2028). Focused on RTL design, computer architecture, and ASIC/FPGA implementation.
+
+[Email](mailto:rahulprashanth.241ec144@nitk.edu.in) · [LinkedIn](https://www.linkedin.com/in/rahul-prashanth-956229313)
 
 ---
 
-## 🚀 About Me
+## Open-Source Contributions
 
-I am a **B.Tech ECE undergraduate (Class of 2028)** at the **National Institute of Technology Karnataka (NITK) Surathkal**. 
-My passion lies in building highly optimized digital systems, exploring computer architecture, and diving deep into ASIC and FPGA workflows.
+- **Verilator** — [`#9674`](https://github.com/verilator/verilator/pull/9674) Fix internal error on wide constant select indices *(merged)*
+- **Verilator** — [`#9709`](https://github.com/verilator/verilator/pull/9709) Fix reading forced interface signals through virtual interfaces *(open)*
+- **OpenTitan** — [`#33600`](https://github.com/lowRISC/opentitan/pull/33600) `[usbdev,rtl]` Wait for `OsIdle` before starting `tx_osc_test_mode` *(open)*
 
-- 👯 **Community & Leadership:** Sub SIG Head & SMP Mentor at **ACM NITK Vidyut Club**, where I organize technical workshops and managed *Innovision* (flagship event).
-- 💬 **Ask me about:** Verilog, RTL design, static timing analysis, and FPGA prototyping.
+## Selected Projects
 
----
+- **[`rtl2gds-ieee754-fpu`](https://github.com/rahulprashanth01/rtl2gds-ieee754-fpu)** — Pipelined IEEE-754 single-precision floating-point adder taken RTL-to-GDSII on SkyWater 130nm (`sky130_fd_sc_hd`) via OpenLane/OpenROAD. Closed timing at 142.8 MHz (7.0 ns, +1.54 ns setup / +0.24 ns hold), 1,294 cells, 26,646 um² die area, 5.40 mW total power, DRC/LVS/antenna clean.
+- **[`FPGA-RAY-MARCHING`](https://github.com/rahulprashanth01/FPGA-RAY-MARCHING)** — Real-time 3D SDF ray-marching engine in Verilog on Artix-7 (Nexys4 DDR). 12 parallel ray units, Q6.16 fixed-point datapath, double-buffered BRAM frame store, 800×600 VGA output (50.7k LUTs, 153 DSPs, 32 BRAMs; +1.716 ns WNS).
+- **[`singleriscv`](https://github.com/rahulprashanth01/singleriscv)** — Modular single-cycle RV32I processor core in Verilog implementing all 37 base integer instructions (R/I/S/B/U/J-type) with Icarus Verilog verification testbench.
+- **[`wec-systems-pc`](https://github.com/rahulprashanth01/wec-systems-pc)** — Parallel computing and systems implementations: 4-thread `pthreads` array summation, lock-free C11 atomics SPSC ring buffer, and an OpenGL ES 3.1 compute-shader cellular automaton on Android NDK.
 
-## 🛠️ Tech Stack & Tools
+## Stack
 
-<details open>
-  <summary><b>👨‍💻 Hardware Description & Programming</b></summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/Verilog-8A2BE2?style=for-the-badge&logoColor=white" alt="Verilog" />
-    <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-    <img src="https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  </p>
-</details>
+- **HDL & Verification:** SystemVerilog, Verilog, Verilator, Icarus Verilog, GTKWave
+- **ASIC & FPGA:** OpenLane, OpenROAD, Yosys, Sky130 PDK, Vivado (Artix-7)
+- **Software:** C, C++, Python (NumPy, SciPy), Linux, Git
 
-<details open>
-  <summary><b>⚙️ EDA Tools & Platforms</b></summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/Vivado-FFB000?style=for-the-badge&logo=amd&logoColor=black" alt="Vivado" />
-    <img src="https://img.shields.io/badge/OpenLane-00599C?style=for-the-badge&logoColor=white" alt="OpenLane" />
-    <img src="https://img.shields.io/badge/Yosys-013243?style=for-the-badge&logoColor=white" alt="Yosys" />
-    <img src="https://img.shields.io/badge/Icarus_Verilog-11557C?style=for-the-badge&logoColor=white" alt="Icarus Verilog" />
-    <img src="https://img.shields.io/badge/GTKWave-4B0082?style=for-the-badge&logoColor=white" alt="GTKWave" />
-    <img src="https://img.shields.io/badge/FPGA-1E90FF?style=for-the-badge&logoColor=white" alt="FPGA" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-    <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
-    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
-  </p>
-</details>
+## Background
 
----
-
-## 💡 Featured Projects
-
-| Project | Description | Focus Areas |
-|---|---|---|
-| **[IEEE-754 FPU RTL-to-GDSII](https://github.com/rahulprashanth01/rtl2gds-ieee754-fpu)** | Executed a full ASIC design flow from RTL to GDSII using Sky130 PDK for a pipelined single-precision FPU adder. | ASIC Flow, OpenLane, Synthesis, Physical Design |
-| **[FPGA Ray Marcher](https://github.com/rahulprashanth01/FPGA-RAY-MARCHING)** | Designed a hardware-accelerated SDF ray-marching engine in Verilog. Deployed on an Artix-7 FPGA to render 3D scenes over VGA. | Verilog, RTL Design, Digital Logic, FPGA |
-| **[Single-Cycle RISC-V Processor](https://github.com/rahulprashanth01/SingleCycleRISCV)** | Designed and implemented a fully functional single-cycle RV32I core supporting 37 base integer instructions. | Computer Architecture, Datapath, RTL |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rahulprashanth01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulprashanth01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=rahulprashanth01&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 🎯 What I'm Looking For
-
-I am actively seeking **internship opportunities** in the following domains:
-- 🖥️ **Hardware Engineering & Computer Architecture**
-- 🔌 **RTL Design & FPGA Development**
-- 🔬 **ASIC Design**
-- ⚡ **Digital System Design**
-
-*I enjoy tackling technically challenging hardware projects that demand strong digital design fundamentals and clean RTL implementation.*
-
----
-
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/rahul-prashanth-956229313">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rahulprashanth.241ec144@nitk.edu.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <b>Building next-generation digital systems and hardware architectures. 🚀</b>
-</p>
+- Sub-SIG Head & SMP Mentor at **ACM NITK** (Vidyut Club) — technical workshops and *Innovision*.
+- Open to internships in **RTL design, ASIC/FPGA engineering, and computer architecture**.
